@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meniscus</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="meniscus-page text-light d-flex flex-column min-vh-100">
+
+  <header class="meniscus-header sticky-top border-bottom border-secondary border-opacity-25 px-2 px-sm-3 py-3">
+    <nav class="navbar navbar-dark d-flex justify-content-center p-0" aria-label="Primary bead navigation">
+      <div id="beadBar" class="bead-bar bead-bar--header position-relative d-flex align-items-center justify-content-between rounded-pill">
+        <span id="beadIndicator" class="bead-indicator bead-indicator--header" aria-hidden="true">
+          <span id="beadIcon" class="bead-icon bead-icon--header">⌂</span>
+          <span id="beadLabel" class="bead-label bead-label--header">Home</span>
+        </span>
+
+        <button type="button" class="bead-btn bead-btn--header active"
+                aria-label="Home"
+                data-tab="home"
+                data-label="Home"
+                data-icon="⌂"
+                data-title="Home"
+                data-subtitle="Everything, on one surface."
+                data-color="#a3e635"
+                data-cards='[
+                  {"title":"Unified Surface","text":"Keep core views and actions reachable without hunting across menus."},
+                  {"title":"Tactile Bead","text":"Drag or tap along the bar with spring motion and live glow."},
+                  {"title":"Responsive Grid","text":"Adapts smoothly from single-column phones to wide desktops."}
+                ]'>⌂</button>
+
+        <button type="button" class="bead-btn bead-btn--header"
+                aria-label="Profile"
+                data-tab="profile"
+                data-label="Profile"
+                data-icon="☺"
+                data-title="Codilla Jerry G."
+                data-subtitle="CIT 511 • Member & Builder"
+                data-color="#38bdf8"
+                data-cards='[
+                  {"title":"Frontend & UI","text":"Crafted responsive layouts, custom styling, and interactive controls."},
+                  {"title":"Git Workflow","text":"Committed modular updates and verified mobile views in DevTools."},
+                  {"title":"Team Collaboration","text":"Synced page sections and features with the group repository."}
+                ]'>☺</button>
+
+        <button type="button" class="bead-btn bead-btn--header"
+                aria-label="Messages"
+                data-tab="messages"
+                data-label="Messages"
+                data-icon="💬"
+                data-title="Messages"
+                data-subtitle="Three unread. All of them kind."
+                data-color="#fb923c"
+                data-cards='[
+                  {"title":"Design Review","text":"Bead spring timing and dark contrast approved for mobile."},
+                  {"title":"Repo Sync","text":"All group members pushed their assigned sections to GitHub."},
+                  {"title":"Lab Check","text":"Viewport meta tag and DevTools phone check verified."}
+                ]'>💬</button>
+
+        <button type="button" class="bead-btn bead-btn--header"
+                aria-label="Gallery"
+                data-tab="gallery"
+                data-label="Gallery"
+                data-icon="◔"
+                data-title="Gallery"
+                data-subtitle="Frames worth keeping in view."
+                data-color="#c084fc"
+                data-cards='[
+                  {"title":"Desktop Capture","text":"Full-width stage with centered pill bar and glowing accent."},
+                  {"title":"Phone View","text":"Stacked cards and collapsible navigation bar in DevTools."},
+                  {"title":"Motion Study","text":"Squash-and-stretch feedback during pointer drag."}
+                ]'>◔</button>
+
+        <button type="button" class="bead-btn bead-btn--header"
+                aria-label="Settings"
+                data-tab="settings"
+                data-label="Settings"
+                data-icon="⚙"
+                data-title="Settings"
+                data-subtitle="Fewer switches. Better defaults."
+                data-color="#f43f5e"
+                data-cards='[
+                  {"title":"Accent Tokens","text":"Each tab updates CSS custom properties for color and glow."},
+                  {"title":"Bootstrap 5","text":"Uses Bootstrap grid and navbar components without editing core CSS."},
+                  {"title":"Submission Ready","text":"Labeled screenshots, commit log, and reflection compiled in one PDF."}
+                ]'>⚙</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow-1 px-3 py-5">
+    <section id="stage" class="text-center mb-4">
+      <div class="small text-uppercase tracking-label text-secondary mb-2">● MENISCUS</div>
+      <h1 id="stageTitle" class="display-3 fw-bold mb-2">Home</h1>
+      <p id="stageSubtitle" class="text-secondary mb-0">Everything, on one surface.</p>
+    </section>
+
+    <section id="profileSpotlight" class="container mb-4 d-none" style="max-width: 860px;" aria-label="Profile details">
+      <div class="card meniscus-card profile-spotlight-card">
+        <div class="card-body p-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-4">
+          <div class="d-flex align-items-center gap-3">
+            <div class="profile-avatar rounded-circle d-grid place-items-center fw-bold fs-4 flex-shrink-0">
+              CJ
+            </div>
+            <div>
+              <div class="small text-uppercase tracking-label text-info mb-1">Member Profile</div>
+              <h2 class="h4 fw-bold mb-1">Codilla Jerry G.</h2>
+              <p class="small text-secondary mb-0">
+                Building clean, responsive interfaces with HTML5, Bootstrap 5, custom CSS motion, and interactive JS.
+              </p>
+            </div>
+          </div>
+
+          <div class="d-flex gap-4 text-center border-top border-md-top-0 pt-3 pt-md-0">
+            <div>
+              <div class="fw-bold fs-5 text-light">CIT 511</div>
+              <div class="small text-secondary">Course</div>
+            </div>
+            <div>
+              <div class="fw-bold fs-5 text-light">W2</div>
+              <div class="small text-secondary">Lab</div>
+            </div>
+            <div>
+              <div class="fw-bold fs-5 text-light">Active</div>
+              <div class="small text-secondary">Status</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="container mb-5" style="max-width: 860px;">
+      <div id="cardsRow" class="row g-3">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card meniscus-card h-100">
+            <div class="card-body">
+              <h2 class="h6 card-title fw-semibold">Unified Surface</h2>
+              <p class="card-text small text-secondary mb-0">Keep core views and actions reachable without hunting across menus.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card meniscus-card h-100">
+            <div class="card-body">
+              <h2 class="h6 card-title fw-semibold">Tactile Bead</h2>
+              <p class="card-text small text-secondary mb-0">Drag or tap along the bar with spring motion and live glow.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card meniscus-card h-100">
+            <div class="card-body">
+              <h2 class="h6 card-title fw-semibold">Responsive Grid</h2>
+              <p class="card-text small text-secondary mb-0">Adapts smoothly from single-column phones to wide desktops.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="container d-none" style="max-width: 860px;" aria-label="Image gallery">
+      <div class="d-flex align-items-center justify-content-between mb-3">
+        <h2 class="h6 text-uppercase tracking-label text-secondary m-0">● Gallery (6 Frames)</h2>
+        <span class="small text-secondary font-monospace">1 / 2 / 3 cols</span>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-4">
+          <figure class="card meniscus-card gallery-card h-100 m-0 overflow-hidden">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Cdefs%3E%3CradialGradient id='g1' cx='50%25' cy='50%25' r='60%25'%3E%3Cstop offset='0%25' stop-color='%23a3e635' stop-opacity='0.45'/%3E%3Cstop offset='100%25' stop-color='%2317171f' stop-opacity='1'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23g1)'/%3E%3Ccircle cx='300' cy='200' r='70' fill='%23a3e635'/%3E%3C/svg%3E"
+                 class="card-img-top gallery-img" alt="Lime glow orb on dark surface">
+            <figcaption class="card-body py-2 px-3">
+              <div class="small fw-semibold">01 • Lime Pulse</div>
+              <div class="small text-secondary">Primary home accent</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <figure class="card meniscus-card gallery-card h-100 m-0 overflow-hidden">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Cdefs%3E%3CradialGradient id='g2' cx='50%25' cy='50%25' r='60%25'%3E%3Cstop offset='0%25' stop-color='%2338bdf8' stop-opacity='0.45'/%3E%3Cstop offset='100%25' stop-color='%2317171f' stop-opacity='1'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23g2)'/%3E%3Ccircle cx='300' cy='200' r='70' fill='%2338bdf8'/%3E%3C/svg%3E"
+                 class="card-img-top gallery-img" alt="Sky blue glow orb on dark surface">
+            <figcaption class="card-body py-2 px-3">
+              <div class="small fw-semibold">02 • Sky Member</div>
+              <div class="small text-secondary">Profile highlight frame</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <figure class="card meniscus-card gallery-card h-100 m-0 overflow-hidden">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Cdefs%3E%3CradialGradient id='g3' cx='50%25' cy='50%25' r='60%25'%3E%3Cstop offset='0%25' stop-color='%23fb923c' stop-opacity='0.45'/%3E%3Cstop offset='100%25' stop-color='%2317171f' stop-opacity='1'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23g3)'/%3E%3Ccircle cx='300' cy='200' r='70' fill='%23fb923c'/%3E%3C/svg%3E"
+                 class="card-img-top gallery-img" alt="Amber glow orb on dark surface">
+            <figcaption class="card-body py-2 px-3">
+              <div class="small fw-semibold">03 • Amber Thread</div>
+              <div class="small text-secondary">Messages wave tone</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <figure class="card meniscus-card gallery-card h-100 m-0 overflow-hidden">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Cdefs%3E%3CradialGradient id='g4' cx='50%25' cy='50%25' r='60%25'%3E%3Cstop offset='0%25' stop-color='%23c084fc' stop-opacity='0.45'/%3E%3Cstop offset='100%25' stop-color='%2317171f' stop-opacity='1'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23g4)'/%3E%3Ccircle cx='300' cy='200' r='70' fill='%23c084fc'/%3E%3C/svg%3E"
+                 class="card-img-top gallery-img" alt="Violet glow orb on dark surface">
+            <figcaption class="card-body py-2 px-3">
+              <div class="small fw-semibold">04 • Violet Frame</div>
+              <div class="small text-secondary">Visual study specimen</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <figure class="card meniscus-card gallery-card h-100 m-0 overflow-hidden">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Cdefs%3E%3CradialGradient id='g5' cx='50%25' cy='50%25' r='60%25'%3E%3Cstop offset='0%25' stop-color='%23f43f5e' stop-opacity='0.45'/%3E%3Cstop offset='100%25' stop-color='%2317171f' stop-opacity='1'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23g5)'/%3E%3Ccircle cx='300' cy='200' r='70' fill='%23f43f5e'/%3E%3C/svg%3E"
+                 class="card-img-top gallery-img" alt="Rose glow orb on dark surface">
+            <figcaption class="card-body py-2 px-3">
+              <div class="small fw-semibold">05 • Rose Switch</div>
+              <div class="small text-secondary">Config state marker</div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <figure class="card meniscus-card gallery-card h-100 m-0 overflow-hidden">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Cdefs%3E%3CradialGradient id='g6' cx='50%25' cy='50%25' r='60%25'%3E%3Cstop offset='0%25' stop-color='%232dd4bf' stop-opacity='0.45'/%3E%3Cstop offset='100%25' stop-color='%2317171f' stop-opacity='1'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23g6)'/%3E%3Ccircle cx='300' cy='200' r='70' fill='%232dd4bf'/%3E%3C/svg%3E"
+                 class="card-img-top gallery-img" alt="Teal glow orb on dark surface">
+            <figcaption class="card-body py-2 px-3">
+              <div class="small fw-semibold">06 • Teal Grid</div>
+              <div class="small text-secondary">Responsive layout check</div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-3 px-4 border-top border-secondary border-opacity-25 small text-secondary mt-auto">
+    <div class="container-fluid d-flex flex-column flex-sm-row justify-content-between gap-2">
+      <span>Group Name — CIT 511</span>
+      <span>2026</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
